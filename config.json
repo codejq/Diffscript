@@ -1,0 +1,49 @@
+{
+  "source_dir": "y:",
+  "output_dir": "C:/y",
+
+  "_comment_date": "Enter the day, month, and year separately. Files modified after this date will be copied:",
+  "day": 25,
+  "month": 12,
+  "year": 2025,
+
+  "exclude_dirs": [
+    "node_modules",
+    ".git",
+    "dist",
+    "build",
+    "__pycache__",
+    ".vscode",
+    ".idea",
+    "bin",
+    "obj"
+  ],
+
+  "exclude_extensions": [
+    ".log",
+    ".tmp",
+    ".cache",
+    ".pyc",
+    ".pyo",
+    ".suo",
+    ".ip",
+    ".config",
+    ".cfg",
+    ".cert",
+    ".pom",
+    ".user"
+  ],
+
+  "_comment_include": "Leave empty [] to copy all file types, or specify extensions to copy only those types",
+  "include_extensions": [".js", ".css", ".php", ".hnt"],
+
+  "exclude_files": [
+    "package-lock.json",
+    "yarn.lock",
+    ".env.local",
+    ".DS_Store",
+    "data.hnt",
+    "me.txt",
+    "Thumbs.db"
+  ]
+}
